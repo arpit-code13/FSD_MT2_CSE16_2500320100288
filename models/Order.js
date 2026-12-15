@@ -1,11 +1,12 @@
 const mongoose = require("mongoose");
 
 const orderSchema = new mongoose.Schema({
-  userId: {
+  userName: {
     type: String,
     required: true,
+    trim: true,
   },
-  items: [
+  products: [
     {
       productId: {
         type: mongoose.Schema.Types.ObjectId,
@@ -15,6 +16,7 @@ const orderSchema = new mongoose.Schema({
       quantity: {
         type: Number,
         required: true,
+        min: 1,
       },
       price: {
         type: Number,
@@ -25,17 +27,14 @@ const orderSchema = new mongoose.Schema({
   totalAmount: {
     type: Number,
     required: true,
+    min: 0,
   },
-  shippingAddress: {
-    type: String,
-    required: true,
-  },
-  status: {
+  orderStatus: {
     type: String,
     enum: ["Pending", "Processing", "Shipped", "Delivered", "Cancelled"],
     default: "Pending",
   },
-  createdAt: {
+  orderDate: {
     type: Date,
     default: Date.now,
   },
