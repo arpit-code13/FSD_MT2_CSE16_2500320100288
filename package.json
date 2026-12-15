@@ -1,0 +1,27 @@
+{
+  "name": "project_mt_2",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000F\u0000S\u0000D\u0000_\u0000M\u0000T\u00002\u0000_\u0000C\u0000S\u0000E\u00001\u00006\u0000_\u00002\u00005\u00000\u00000\u00003\u00002\u00000\u00001\u00000\u00000\u00002\u00008\u00008\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arpit-code13/FSD_MT2_CSE16_2500320100288.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/arpit-code13/FSD_MT2_CSE16_2500320100288/issues"
+  },
+  "homepage": "https://github.com/arpit-code13/FSD_MT2_CSE16_2500320100288#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.5"
+  }
+}
